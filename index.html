@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ずっとオン、でもそれでいい。</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@300;400;600&family=Shippori+Mincho:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink: #1c1a17;
+    --muted: #7a7060;
+    --accent: #8b6f47;
+    --paper: #f5f0e8;
+    --cream: #faf7f2;
+    --line: #ddd5c4;
+  }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: 'Noto Serif JP', serif;
+    font-weight: 300;
+    line-height: 2;
+    min-height: 100vh;
+  }
+
+  .page {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 80px 32px 120px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-bottom: 32px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .eyebrow::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: var(--line);
+  }
+
+  h1 {
+    font-family: 'Shippori Mincho', serif;
+    font-size: clamp(26px, 5vw, 38px);
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0.03em;
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 64px;
+    letter-spacing: 0.05em;
+  }
+
+  .divider {
+    width: 40px;
+    height: 2px;
+    background: var(--accent);
+    margin: 48px 0;
+  }
+
+  p {
+    font-size: clamp(15px, 2.5vw, 16.5px);
+    margin-bottom: 1.8em;
+    text-align: justify;
+    color: var(--ink);
+  }
+
+  .pullquote {
+    margin: 56px 0;
+    padding: 0 0 0 28px;
+    border-left: 3px solid var(--accent);
+  }
+  .pullquote p {
+    font-family: 'Shippori Mincho', serif;
+    font-size: clamp(17px, 3vw, 21px);
+    font-weight: 600;
+    line-height: 1.9;
+    color: var(--ink);
+    margin: 0;
+  }
+
+  .schedule {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 2px;
+    padding: 32px 36px;
+    margin: 40px 0;
+  }
+  .schedule-title {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--muted);
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .schedule-row {
+    display: flex;
+    gap: 20px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+  }
+  .schedule-row:last-child { border-bottom: none; }
+  .schedule-time {
+    color: var(--accent);
+    font-weight: 600;
+    min-width: 80px;
+    letter-spacing: 0.05em;
+  }
+  .schedule-desc { color: var(--ink); }
+
+  .closing {
+    margin-top: 72px;
+    padding-top: 40px;
+    border-top: 1px solid var(--line);
+    font-size: 13px;
+    color: var(--muted);
+    letter-spacing: 0.08em;
+    text-align: right;
+  }
+
+  @media (max-width: 480px) {
+    .page { padding: 48px 20px 80px; }
+    .pullquote { padding-left: 20px; }
+    .schedule { padding: 24px 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="eyebrow">Working Style Essay</div>
+
+  <h1>ずっとオン、でもそれでいい。</h1>
+  <p class="subtitle">私のリモートワークとライフワークバランスの話</p>
+
+  <p>
+    会社まで、ドア2ドアで3時間かかる。だから、毎日通勤するなんて最初から考えていなかった。創業した16年前から、ずっとリモートワークだ。コロナ禍でリモートワーク元年と騒がれた時も、「あ、ようやく世の中が追いついてきたな」という感覚だった。今は月に1回行くか行かないか、くらいの感じで会社に顔を出す。
+  </p>
+
+  <p>
+    自宅で仕事をしている。たまに気分転換でカフェやコワーキングスペースに行くこともあるけど、基本は家だ。ちなみに農家もやっているので、家の中には仕事だけじゃなくていろんな「やること」がある。それが自分には合っている気がする。
+  </p>
+
+  <div class="divider"></div>
+
+  <p>
+    朝は3時半か4時に起きる。まず6時半まで仕事をして、それから奥さんのお弁当と息子・両親の朝ごはんを作る。子供を学校に送り出したら、また8時から仕事を再開する。
+  </p>
+
+  <div class="schedule">
+    <div class="schedule-title">A Day in My Life</div>
+    <div class="schedule-row">
+      <span class="schedule-time">3:30〜4:00</span>
+      <span class="schedule-desc">起床・仕事開始</span>
+    </div>
+    <div class="schedule-row">
+      <span class="schedule-time">〜6:30</span>
+      <span class="schedule-desc">早朝の仕事時間</span>
+    </div>
+    <div class="schedule-row">
+      <span class="schedule-time">〜8:00</span>
+      <span class="schedule-desc">お弁当・朝ごはん作り、息子を学校へ送る</span>
+    </div>
+    <div class="schedule-row">
+      <span class="schedule-time">8:00〜</span>
+      <span class="schedule-desc">仕事再開</span>
+    </div>
+    <div class="schedule-row">
+      <span class="schedule-time">18:00</span>
+      <span class="schedule-desc">息子のお迎え</span>
+    </div>
+    <div class="schedule-row">
+      <span class="schedule-time">夕方〜夜</span>
+      <span class="schedule-desc">息子とお風呂・宿題・晩御飯づくり</span>
+    </div>
+    <div class="schedule-row">
+      <span class="schedule-time">22:00</span>
+      <span class="schedule-desc">息子と就寝</span>
+    </div>
+    <div class="schedule-row">
+      <span class="schedule-time">〜23:00</span>
+      <span class="schedule-desc">仕事のまとめ・就寝</span>
+    </div>
+  </div>
+
+  <p>
+    終了時間は18時半と決めているけど、実際には19時半くらいまで仕事をしていることが多い。夕方6時には息子を迎えに行って、一緒にお風呂に入る。学校でのことを話してもらって、宿題を見て、動画を一緒に観ることもある。22時には息子と寝て、そこから少し仕事をまとめて、また翌朝4時に起きる。そんな繰り返しだ。
+  </p>
+
+  <div class="divider"></div>
+
+  <p>
+    よく「オンとオフを大事に」という話を聞く。でも正直、自分にはその感覚があまりピンとこない。オフにする理由がわからない、というか。自分の場合、ずっとオンな状態が普通で、それが苦になっていない。
+  </p>
+
+  <div class="pullquote">
+    <p>仕事も、家族との時間も、農作業も、全部まとめて「自分の人生」だと思っている。時間で分けるより、気持ちで分ける感じ。</p>
+  </div>
+
+  <p>
+    仕事に集中しなければいけない時間には、家族にもそう伝えて理解してもらっている。逆に、父親の病院に付き添わなければいけない時は、就業時間であっても社長に話して時間をもらう。大切な人をないがしろにしない、大切な仕事もないがしろにしない。どちらかを犠牲にしないで済んでいる状態が、自分にとっての「バランス」なんだと思う。
+  </p>
+
+  <p>
+    ただ、こういう働き方が成り立っているのは、自分だけの話じゃない。会社が、社長が、仲間が理解してくれているから。それなしには成り立たなかったと思う。
+  </p>
+
+  <div class="divider"></div>
+
+  <p>
+    「これが理想の働き方だ」と最初から描いていたわけじゃない。創業当時に社長や仲間と「こういう働き方をしていこうよ」と話して、それを実行してきた結果、気づいたら「あ、これ理想だな」と思えるようになっていた。みんなで試して、改善して、工夫して、少しずつ育ててきたものだ。
+  </p>
+
+  <p>
+    理想の働き方は、人それぞれだと思う。自宅では集中できない人もいるだろうし、家族から切り離された環境の方が力を発揮できる人もいる。通勤時間が自分を整える時間になっている人だっているかもしれない。
+  </p>
+
+  <div class="pullquote">
+    <p>不満がたまらない状態が、理想なんじゃないかな。それがリモートなのか、近所のコワーキングなのか、きっちり残業なしの会社なのか——そこは人それぞれ。</p>
+  </div>
+
+  <p>
+    自分にとって今の働き方はとても理想的だと感じている。そしてできれば、家族にもそう思ってもらえていると、嬉しいなと思っている。
+  </p>
+
+  <div class="closing">岩瀬 貴之</div>
+
+</div>
+</body>
+</html>
